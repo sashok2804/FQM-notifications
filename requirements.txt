@@ -1,0 +1,73 @@
+# Основные зависимости для системы мониторинга очереди
+
+# HTTP клиент для работы с API
+requests>=2.31.0
+
+# Парсинг YAML конфигурационных файлов
+PyYAML>=6.0.1
+
+# Кроссплатформенные уведомления
+plyer>=2.1.0
+
+# Звуковые уведомления (альтернатива - можно выбрать одну из двух)
+pygame>=2.5.2
+# playsound>=1.3.0  # более простая альтернатива pygame
+
+# Daemonization для Linux
+python-daemon>=3.0.1
+
+# CLI интерфейс
+click>=8.1.7
+
+# Валидация конфигурационных файлов
+jsonschema>=4.17.3
+
+# Логирование с улучшенными возможностями
+colorlog>=6.7.0
+
+# Работа с датами и временем
+python-dateutil>=2.8.2
+
+# Системные утилиты
+psutil>=5.9.5
+
+# Для работы с PID файлами
+lockfile>=0.12.2
+
+# Опциональные зависимости для расширенного функционала
+
+# Для отправки email уведомлений (если потребуется в будущем)
+# smtplib - встроен в Python
+
+# Для интеграции с Telegram (если потребуется)
+# python-telegram-bot>=20.0
+
+# Для более красивых логов в development режиме
+rich>=13.5.2
+
+# Для валидации URL и других данных
+validators>=0.22.0
+
+# Для работы с переменными окружения
+python-dotenv>=1.0.0
+
+# Для тестирования (development зависимости)
+# pytest>=7.4.0
+# pytest-mock>=3.11.1
+# pytest-cov>=4.1.0
+# black>=23.7.0
+# flake8>=6.0.0
+# mypy>=1.5.1
+
+# Минимальные системные требования:
+# Python >= 3.8
+# Linux (протестировано на RedOS)
+# Desktop environment с поддержкой notifications
+# Audio система (ALSA/PulseAudio) для звуковых уведомлений
+
+# Установка:
+# pip install -r requirements.txt
+
+# Для development:
+# pip install -r requirements.txt
+# pip install pytest pytest-mock pytest-cov black flake8 mypy
